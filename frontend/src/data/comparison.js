@@ -1,0 +1,38 @@
+export const comparisonData = [
+  {
+    id: 1,
+    platform: "Amazon",
+    price: 79999,
+    delivery: "Tomorrow",
+    rating: 4.8,
+    best: false,
+    url: "#",
+  },
+  {
+    id: 2,
+    platform: "Flipkart",
+    price: 78499,
+    delivery: "Today",
+    rating: 4.9,
+    best: true,
+    url: "#",
+  },
+  {
+    id: 3,
+    platform: "Croma",
+    price: 80499,
+    delivery: "2 Days",
+    rating: 4.7,
+    best: false,
+    url: "#",
+  },
+  {
+    id: 4,
+    platform: "Reliance Digital",
+    price: 79799,
+    delivery: "Tomorrow",
+    rating: 4.6,
+    best: false,
+    url: "#",
+  },
+];
