@@ -1,18 +1,36 @@
+import iphone from "../assets/images/products/iphone16pro.png";
 export const searchResults = [
   {
     id: 1,
     name: "iPhone 16 Pro",
     platform: "Amazon",
     price: 79999,
+    oldPrice: 84999,
+    discount: "6% OFF",
     rating: 4.8,
-    image: "https://placehold.co/400x400?text=iPhone+16",
+    delivery: "Tomorrow",
+    image: "https://placehold.co/600x600?text=iPhone+16+Pro",
   },
   {
     id: 2,
     name: "MacBook Air M4",
     platform: "Flipkart",
     price: 94999,
+    oldPrice: 99999,
+    discount: "5% OFF",
     rating: 4.9,
-    image: "https://placehold.co/400x400?text=MacBook",
+    delivery: "Today",
+    image: "https://placehold.co/600x600?text=MacBook+Air+M4",
+  },
+  {
+    id: 3,
+    name: "PlayStation 5",
+    platform: "Croma",
+    price: 49999,
+    oldPrice: 54999,
+    discount: "9% OFF",
+    rating: 4.7,
+    delivery: "2 Days",
+    image: "https://placehold.co/600x600?text=PS5",
   },
 ];

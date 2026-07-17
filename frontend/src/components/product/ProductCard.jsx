@@ -25,11 +25,11 @@ export default function ProductCard({ product }) {
 
         <div className="mt-5 flex items-end gap-3">
           <span className="text-2xl font-bold text-white">
-            ₹{product.price.toLocaleString()}
+            ₹{product.price?.toLocaleString() || "N/A"}
           </span>
 
           <span className="text-gray-500 line-through">
-            ₹{product.oldPrice.toLocaleString()}
+            {product.oldPrice ? `₹${product.oldPrice.toLocaleString()}` : ""}
           </span>
         </div>
 
